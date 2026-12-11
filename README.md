@@ -1,17 +1,17 @@
 # EXP 3 - Delhi Air Quality Analysis
----
-### Name: Mohamed Fazludeen M
+
+### Developed By: Mohamed Fazludeen M
 ---
 ### Reg No.: 212225040240
 ---
 
-**Aim**
+# Aim
 
 
 To compare air quality parameters in Delhi across different stations and analyze the relationship between pollutants (e.g., PM2.5 and NO₂) using scatter plots and correlation analysis.
 
 
-**Procedure / Algorithm**
+# Algorithm
 
 1)Load the dataset using pandas.
 
